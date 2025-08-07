@@ -18,6 +18,7 @@ public class StandAloneTest {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
+		//Adding comment
 		WebDriverManager.chromedriver().setup();// chromedriver will be automatically downloaded based on the version
 		WebDriver driver = new ChromeDriver();
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
